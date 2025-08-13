@@ -1,0 +1,80 @@
+  /* Background Image for the entire app */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: url('./calculator.jpg') no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  color: rgb(36, 33, 33);
+  text-shadow: 2px 2px 5px #000;
+}
+
+/* Calculator Container */
+div {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Display input field */
+.display input {
+  width: 260px;
+  padding: 15px;
+  font-size: 24px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: none;
+  text-align: right;
+  background-color: #f0f0f0;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+/* General button styles */
+input[type="button"] {
+  width: 60px;
+  height: 60px;
+  font-size: 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 10px;
+  background-color: #ffffffcc;
+  box-shadow: 0 4px #999;
+  cursor: pointer;
+  transition: transform 0.1s ease-in-out;
+}
+
+input[type="button"]:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px #666;
+}
+
+/* Operator button styling */
+.operator,
+.operators {
+  background-color: #f39c12;
+  color: rgb(99, 86, 86);
+}
+
+.operator:hover,
+.operators:hover {
+  background-color: #e67e22;
+}
+
+/* Equal button styling */
+.equal {
+  width: 125px;
+  background-color: #27ae60;
+  color: rgb(20, 13, 13);
+}
+
+.equal:hover {
+  background-color: #2ecc71;
+}
+
